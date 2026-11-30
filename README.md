@@ -1,7 +1,7 @@
 ---
 Title: Sobchak Security Website
-Date: 2026-11-29
-Comment: Static placeholder website hosted on GitHub Pages for www.sobchak-security.com.
+Date: 2026-11-30
+Comment: Static placeholder website hosted on GitHub Pages for static.sobchak-security.com.
 Keywords:
   - github-pages
   - static-site
@@ -15,7 +15,7 @@ Diagrams: none
 
 # Sobchak Security Website
 
-This repository hosts the static website for `https://www.sobchak-security.com` using GitHub Pages.
+This repository hosts the static website for `https://static.sobchak-security.com` using GitHub Pages.
 
 ## Repository layout
 
@@ -32,7 +32,8 @@ This repository hosts the static website for `https://www.sobchak-security.com` 
 - The canonical Git remote is `ssgh:sobchak-security/website.git`.
 - The site MUST serve only `site/index.html`.
 - Deployments MUST use the GitHub Actions workflow (`.github/workflows/deploy-pages.yml`) with the repository's GitHub Pages source set to **GitHub Actions**.
-- The custom domain `www.sobchak-security.com` MUST be configured in **Settings > Pages** on GitHub, with **Enforce HTTPS** enabled.
+- The custom domain `static.sobchak-security.com` MUST be configured in **Settings > Pages** on GitHub, with **Enforce HTTPS** enabled.
+- The apex domain `sobchak-security.com` MUST NOT point to GitHub Pages (the non-`www` subdomain `static` avoids GitHub Pages' automatic apex pairing).
 - Repository files outside `site/` MUST NOT be published to GitHub Pages.
 
 ## Deployment
